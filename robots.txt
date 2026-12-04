@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://xingyangshe.github.io/sitemap.xml
+Sitemap: https://xingyshe.github.io/sitemap.xml
